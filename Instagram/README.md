@@ -1,16 +1,138 @@
-# React + Vite
+# Instagram Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Instagram-inspired social media web application built using **React, Vite, Bootstrap, and JSON Server**. Users can explore posts, interact with content, view stories, manage their profile, and follow other users.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**[View Instagram Clone](https://instagram-clone-1-z1dr.onrender.com/)**
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Home Feed:** View posts from different users.
+- **Stories:** View stories with automatic progression and navigation.
+- **Like Posts:** Like posts and retain updated like counts through the API.
+- **Comments:** Add and view comments on posts.
+- **User Profiles:** View and edit profile information.
+- **Follow System:** Follow users and manage followers.
+- **Suggestions:** Discover other users to follow.
+- **Story Viewer:** Open stories in a full-screen viewer.
+- **Responsive Design:** Instagram-inspired interface for different screen sizes.
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic |
+| Vite | Development and build tool |
+| Bootstrap | Styling and responsive layout |
+| React Router | Page navigation |
+| Axios | API requests |
+| JSON Server | Backend REST API |
+| CSS | Custom styling |
+| Render | Deployment |
+
+## 📁 Project Structure
+
+```text
+Instagram_Clone/
+│
+├── Instagram/
+│   ├── public/
+│   │   └── assets/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── Feed.jsx
+│   │   ├── Posts.jsx
+│   │   ├── Profile.jsx
+│   │   ├── Sidebar.jsx
+│   │   ├── Stories.jsx
+│   │   ├── StoryViewer.jsx
+│   │   ├── Suggestions.jsx
+│   │   ├── api.js
+│   │   └── index.css
+│   │
+│   ├── db/
+│   │   └── db.json
+│   ├── package.json
+│   └── vite.config.js
+│
+└── README.md
+```
+
+## ⚙️ Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Zehara-K/Instagram_Clone.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Instagram_Clone/Instagram
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the backend
+
+Open a terminal and run:
+
+```bash
+npx json-server db/db.json --host 0.0.0.0 --port 3000
+```
+
+The backend API will run at:
+
+```text
+http://localhost:3000
+```
+
+### 5. Configure the API URL
+
+In `src/api.js`, use the local backend URL for local development:
+
+```javascript
+const API_URL = "http://localhost:3000";
+
+export default API_URL;
+```
+
+### 6. Start the frontend
+
+Open another terminal in the `Instagram` folder and run:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+## 🚀 Deployment
+
+- **Frontend:** Render Static Site
+- **Backend:** Render Web Service
+- **Repository:** GitHub
+
+## 📌 Future Improvements
+
+- User authentication and authorization.
+- Persistent database integration.
+- Real-time notifications.
+- Direct messaging.
+- Image and video uploads.
+- Search and explore functionality.
+
+## 👩‍💻 Project
+
+Developed as a hands-on project to practice React development, REST API integration, state management, routing, and full-stack application deployment.
