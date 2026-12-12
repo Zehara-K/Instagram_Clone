@@ -1,8 +1,7 @@
-
 import React, { useEffect, useState } from 'react'
+import API_URL from './api'
 import { useNavigate, useParams } from 'react-router-dom'
 import './index.css'
-
 function StoryViewer() {
 
     const { id } = useParams()
@@ -15,7 +14,7 @@ function StoryViewer() {
     // Fetch all stories
     useEffect(() => {
 
-        fetch("http://localhost:3000/story")
+        fetch(`${API_URL}/story`)
             .then(response => response.json())
             .then(data => {
 

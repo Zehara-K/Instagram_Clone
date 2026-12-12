@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 import axios from 'axios'
-
+import API_URL from './api'
 function Profile() {
 
     const [profile, setProfile] = useState(null)
@@ -13,7 +13,7 @@ function Profile() {
     // Fetch Profile, Followers and Posts
     useEffect(() => {
 
-        axios.get('http://localhost:3000/profile')
+        axios.get(`${API_URL}/profile`)
             .then(res => {
                 setProfile({
                     full_name: '',
@@ -28,12 +28,12 @@ function Profile() {
 
         fetchFollowers()
 
-        axios.get('http://localhost:3000/posts')
+        axios.get(`${API_URL}/posts`)
             .then(res => setPosts(res.data))
             .catch(err => console.log(err))
 
         // Optional Following API
-        axios.get('http://localhost:3000/following')
+        axios.get(`${API_URL}/following`)
             .then(res => setFollowingCount(res.data.length))
             .catch(() => setFollowingCount(null))
 
@@ -44,7 +44,7 @@ function Profile() {
     // Fetch Followers
     const fetchFollowers = () => {
 
-        axios.get('http://localhost:3000/followers')
+        axios.get(`${API_URL}/followers`)
             .then(res => setFollowers(res.data))
             .catch(err => console.log(err))
     }
@@ -86,7 +86,7 @@ function Profile() {
         try {
 
             await axios.put(
-                'http://localhost:3000/profile',
+                `${API_URL}/profile`,
                 profile
             )
 
@@ -122,7 +122,7 @@ function Profile() {
         try {
 
             await axios.delete(
-                `http://localhost:3000/followers/${id}`
+                `${API_URL}/followers/${id}`
             )
 
 setFollowers(prev =>

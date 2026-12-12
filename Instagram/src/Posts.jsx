@@ -1,5 +1,5 @@
-
 import React, { useEffect, useState, useRef } from 'react'
+import API_URL from './api'
 
 function Posts() {
 
@@ -16,7 +16,7 @@ function Posts() {
 
     // Fetch Posts
     useEffect(() => {
-        fetch("http://localhost:3000/posts")
+        fetch(`${API_URL}/posts`)
             .then(response => response.json())
             .then(data => setPosts(data))
             .catch(err => console.log(err))
@@ -125,7 +125,7 @@ function Posts() {
     // Update Comments in JSON Server
     const updateComments = (post, updatedComments, callback) => {
 
-        fetch(`http://localhost:3000/posts/${post.id}`, {
+        fetch(`${API_URL}/posts/${post.id}`, {
             method: "PATCH",
             headers: {
                 "Content-Type": "application/json"

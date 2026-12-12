@@ -2,7 +2,7 @@
 import React from 'react'
 import Sidebar from './Sidebar'
 import Suggestions from './Suggestions'
-import Feed from './feed'
+import Feed from './Feed'
 import StoryViewer from './StoryViewer'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import './index.css'

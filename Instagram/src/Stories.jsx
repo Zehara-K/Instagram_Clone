@@ -1,7 +1,6 @@
-
 import React, { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-
+import API_URL from './api'
 function Stories() {
 
   const [stories, setStories] = useState([])
@@ -9,7 +8,7 @@ function Stories() {
 
   useEffect(() => {
 
-    fetch("http://localhost:3000/story")
+    fetch(`${API_URL}/story`)
       .then(response => response.json())
       .then(data => setStories(data))
       .catch(err => console.log(err))

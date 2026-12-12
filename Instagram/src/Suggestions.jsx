@@ -1,25 +1,24 @@
-
 import React, { useState, useEffect } from 'react'
 import axios from 'axios'
-
+import API_URL from './api'
 function Suggestions() {
   const [profile, setProfile] = useState(null)
   const [suggestions, setSuggestions] = useState([])
 
   useEffect(() => {
-    fetch("http://localhost:3000/profile")
+    fetch(`${API_URL}/profile`)
       .then(data => data.json())
       .then(data => setProfile(data))
       .catch(err => console.log(err))
 
-    fetch("http://localhost:3000/suggestions")
+    fetch(`${API_URL}/suggestions`)
       .then(data => data.json())
       .then(data => setSuggestions(data))
       .catch(err => console.log(err))
   }, [])
 
   const handleFollow = (suggestion) => {
-    axios.post('http://localhost:3000/followers', {
+    axios.post(`${API_URL}/followers`, {
       id: Date.now(),
       username: suggestion.username,
       profile_pic: suggestion.profile_pic
