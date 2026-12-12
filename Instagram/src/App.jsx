@@ -1,22 +1,43 @@
+
 import React from 'react'
 import Sidebar from './Sidebar'
 import Suggestions from './Suggestions'
 import Feed from './feed'
+import StoryViewer from './StoryViewer'
+import { Routes, Route, useLocation } from 'react-router-dom'
+import './index.css'
 
+function Layout() {
+  const location = useLocation()
+  const isStoryPage = location.pathname.startsWith('/story/')
 
-function App() {
   return (
-    <div className='d-flex vh-100'>
-      <div className="w-20"> <Sidebar/></div>
-      <div className="w-50"><Feed/></div>
-      <div className="w-30"><Suggestions/></div>
-    </div>
-    
+    <>
+      {isStoryPage ? (
+        <Routes>
+          <Route path="/story/:id/:tot" element={<StoryViewer />} />
+        </Routes>
+      ) : (
+        <div className="app-layout">
+          <div className="sidebar-column">
+            <Sidebar />
+          </div>
+
+          <div className="feed-column">
+            <Feed />
+          </div>
+
+          <div className="suggestions-column">
+            <Suggestions />
+          </div>
+        </div>
+      )}
+    </>
   )
 }
-// w-25 w-50 w-75 w-100 
-export default App
-//rfce
-// json-server --watch db.json --port 3000
-// json-server --watch db.json --port 3000
 
+function App() {
+  return <Layout />
+}
+
+export default App

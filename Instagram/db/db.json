@@ -3,21 +3,21 @@
     {
       "id": "1",
       "user": {
-        "id": 101,
-        "username": "zainab",
-        "profile_pic": "src/assets/profile1.jpg"
+        "id": 106,
+        "username": "riya_rose",
+        "profile_pic": "src/assets/profile1.jpeg"
       },
-      "image": "src/assets/image1.webp",
+      "image": "src/assets/image1.jpeg",
       "caption": "Life is sake",
       "likes": 120,
       "comments": [
         {
-          "user": "sarah_lee",
-          "comment": "Wow this looks amazing 😍"
+          "user": "arjun_99",
+          "comment": "Take me with you next time!"
         },
         {
-          "user": "alex_99",
-          "comment": "Take me with you next time!"
+          "user": "riya_rose",
+          "comment": "hii"
         }
       ],
       "timestamp": "2025-02-10T09:15:00Z"
@@ -26,15 +26,15 @@
       "id": "2",
       "user": {
         "id": 102,
-        "username": "zehara",
-        "profile_pic": "src/assets/profile2.jpg"
+        "username": "sana_vibes",
+        "profile_pic": "src/assets/profile2.jpeg"
       },
-      "image": "src/assets/image2.jpg",
+      "image": "src/assets/image2.jpeg",
       "caption": "Aesthetic one",
       "likes": 230,
       "comments": [
         {
-          "user": "john_doe",
+          "user": "kavin_07",
           "comment": "colours #shines 😍"
         }
       ],
@@ -44,19 +44,19 @@
       "id": "3",
       "user": {
         "id": 103,
-        "username": "ayesha",
+        "username": "noor_diary",
         "profile_pic": "src/assets/profile3.jpg"
       },
-      "image": "src/assets/image3.jpg",
+      "image": "src/assets/image3.jpeg",
       "caption": "Nature heals everything 🌿",
       "likes": 310,
       "comments": [
         {
-          "user": "sarah_lee",
+          "user": "meera_22",
           "comment": "So peaceful 💚"
         },
         {
-          "user": "john_doe",
+          "user": "kavin_07",
           "comment": "Beautiful click 📸"
         }
       ],
@@ -64,34 +64,34 @@
     }
   ],
   "profile": {
-    "id": 101,
-    "username": "zainab2007",
-    "profile_pic": "/src/assets/profile1.jpg"
+    "id": 106,
+    "username": "riya_rose",
+    "profile_pic": "/src/assets/profile1.jpeg"
   },
   "suggestions": [
     {
-      "id": "101",
-      "username": "zainab",
-      "profile_pic": "/src/assets/profile1.jpg"
+      "id": "106",
+      "username": "riya_rose",
+      "profile_pic": "/src/assets/profile1.jpeg"
     },
     {
       "id": "102",
-      "username": "zehara",
-      "profile_pic": "src/assets/profile2.jpg"
+      "username": "sana_vibes",
+      "profile_pic": "src/assets/profile2.jpeg"
     },
     {
       "id": "103",
-      "username": "ayesha",
-      "profile_pic": "src/assets/profile3.jpg"
+      "username": "noor_diary",
+      "profile_pic": "/src/assets/profile3.jpg"
     },
     {
       "id": "104",
-      "username": "aarifa",
+      "username": "tara_smiles",
       "profile_pic": "src/assets/profile3.jpg"
     },
     {
       "id": "105",
-      "username": "sana",
+      "username": "aliya_sky",
       "profile_pic": "src/assets/profile3.jpg"
     }
   ],
@@ -99,60 +99,71 @@
     {
       "id": "1",
       "user": {
-        "id": 101,
-        "username": "zainab",
-        "profile_pic": "src/assets/profile1.jpg"
+        "id": 106,
+        "username": "riya_rose",
+        "profile_pic": "src/assets/profile1.jpeg"
       },
-      "image": "/src/assets/p1.jpg"
+      "image": "/src/assets/p1.jpeg"
     },
     {
       "id": "2",
       "user": {
         "id": 102,
-        "username": "zehara",
-        "profile_pic": "src/assets/profile2.jpg"
+        "username": "sana_vibes",
+        "profile_pic": "src/assets/profile2.jpeg"
       },
-      "image": "/src/assets/p2.jpg"
+      "image": "/src/assets/p2.jpeg"
     },
     {
       "id": "3",
       "user": {
         "id": 103,
-        "username": "ayesha",
+        "username": "noor_diary",
         "profile_pic": "src/assets/profile3.jpg"
       },
-      "image": "/src/assets/p3.jpg"
+      "image": "/src/assets/p3.jpeg"
     }
   ],
   "followers": [
     {
-      "id": "11Jugxrx02U",
-      "username": "zainab"
-    },
-    {
-      "id": "NH4W8C1paZ0",
-      "username": "zainab"
-    },
-    {
-      "id": "JKZtSZxNIpM",
-      "username": "zainab"
-    },
-    {
       "id": "c4iBHKODtyM",
-      "username": "zainab"
+      "username": "aliya_sky",
+      "profile_pic": "/src/assets/profile3.jpg"
     },
     {
       "id": "W3lnOpb2FrE",
-      "username": "zainab"
+      "username": "noor_diary",
+      "profile_pic": "/src/assets/profile3.jpg"
     },
     {
       "id": "Jy1a6NqRtKI",
-      "username": "zehara"
+      "username": "sana_vibes",
+      "profile_pic": "/src/assets/profile2.jpeg"
     },
     {
-      "id": "dt_X2IkyH14",
-      "username": "zehara"
+      "id": "106",
+      "username": "riya_rose",
+      "profile_pic": "/src/assets/profile1.jpeg"
+    },
+    {
+      "id": "103",
+      "username": "noor_diary",
+      "profile_pic": "/src/assets/profile3.jpg"
+    },
+    {
+      "id": "104",
+      "username": "tara_smiles",
+      "profile_pic": "/src/assets/profile3.jpg"
+    },
+    {
+      "id": 1797087394835,
+      "username": "riya_rose",
+      "profile_pic": "/src/assets/profile1.jpeg"
+    },
+    {
+      "id": 1797087400141,
+      "username": "sana_vibes",
+      "profile_pic": "src/assets/profile2.jpeg"
     }
-  ],
-  "$schema": "./node_modules/json-server/schema.json"
+  ]
 }
