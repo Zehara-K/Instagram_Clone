@@ -136,3 +136,17 @@ http://localhost:5173
 ## 👩‍💻 Project
 
 Developed as a hands-on project to practice React development, REST API integration, state management, routing, and full-stack application deployment.
+
+## 📸 Screenshots
+
+### Home Feed
+![Instagram Home Feed](screenshots/home.png)
+
+### Story Viewer
+![Instagram Story Viewer](screenshots/story.png)
+
+### Profile Page
+![Instagram Profile](screenshots/profile.png)
+
+### Comments Section
+![Instagram Comments](screenshots/comments.png)
