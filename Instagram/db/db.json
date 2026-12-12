@@ -5,9 +5,9 @@
       "user": {
         "id": 106,
         "username": "riya_rose",
-        "profile_pic": "src/assets/profile1.jpeg"
+        "profile_pic": "/assets/profile1.jpeg"
       },
-      "image": "src/assets/image1.jpeg",
+      "image": "/assets/image1.jpeg",
       "caption": "Life is sake",
       "likes": 120,
       "comments": [
@@ -27,9 +27,9 @@
       "user": {
         "id": 102,
         "username": "sana_vibes",
-        "profile_pic": "src/assets/profile2.jpeg"
+        "profile_pic": "/assets/profile2.jpeg"
       },
-      "image": "src/assets/image2.jpeg",
+      "image": "/assets/image2.jpeg",
       "caption": "Aesthetic one",
       "likes": 230,
       "comments": [
@@ -45,9 +45,9 @@
       "user": {
         "id": 103,
         "username": "noor_diary",
-        "profile_pic": "src/assets/profile3.jpg"
+        "profile_pic": "/assets/profile3.jpg"
       },
-      "image": "src/assets/image3.jpeg",
+      "image": "/assets/image3.jpeg",
       "caption": "Nature heals everything 🌿",
       "likes": 310,
       "comments": [
@@ -66,33 +66,33 @@
   "profile": {
     "id": 106,
     "username": "riya_rose",
-    "profile_pic": "/src/assets/profile1.jpeg"
+    "profile_pic": "/assets/profile1.jpeg"
   },
   "suggestions": [
     {
       "id": "106",
       "username": "riya_rose",
-      "profile_pic": "/src/assets/profile1.jpeg"
+      "profile_pic": "/assets/profile1.jpeg"
     },
     {
       "id": "102",
       "username": "sana_vibes",
-      "profile_pic": "src/assets/profile2.jpeg"
+      "profile_pic": "/assets/profile2.jpeg"
     },
     {
       "id": "103",
       "username": "noor_diary",
-      "profile_pic": "/src/assets/profile3.jpg"
+      "profile_pic": "/assets/profile3.jpg"
     },
     {
       "id": "104",
       "username": "tara_smiles",
-      "profile_pic": "src/assets/profile3.jpg"
+      "profile_pic": "/assets/profile3.jpg"
     },
     {
       "id": "105",
       "username": "aliya_sky",
-      "profile_pic": "src/assets/profile3.jpg"
+      "profile_pic": "/assets/profile3.jpg"
     }
   ],
   "story": [
@@ -101,69 +101,69 @@
       "user": {
         "id": 106,
         "username": "riya_rose",
-        "profile_pic": "src/assets/profile1.jpeg"
+        "profile_pic": "/assets/profile1.jpeg"
       },
-      "image": "/src/assets/p1.jpeg"
+      "image": "/assets/p1.jpeg"
     },
     {
       "id": "2",
       "user": {
         "id": 102,
         "username": "sana_vibes",
-        "profile_pic": "src/assets/profile2.jpeg"
+        "profile_pic": "/assets/profile2.jpeg"
       },
-      "image": "/src/assets/p2.jpeg"
+      "image": "/assets/p2.jpeg"
     },
     {
       "id": "3",
       "user": {
         "id": 103,
         "username": "noor_diary",
-        "profile_pic": "src/assets/profile3.jpg"
+        "profile_pic": "/assets/profile3.jpg"
       },
-      "image": "/src/assets/p3.jpeg"
+      "image": "/assets/p3.jpeg"
     }
   ],
   "followers": [
     {
       "id": "c4iBHKODtyM",
       "username": "aliya_sky",
-      "profile_pic": "/src/assets/profile3.jpg"
+      "profile_pic": "/assets/profile3.jpg"
     },
     {
       "id": "W3lnOpb2FrE",
       "username": "noor_diary",
-      "profile_pic": "/src/assets/profile3.jpg"
+      "profile_pic": "/assets/profile3.jpg"
     },
     {
       "id": "Jy1a6NqRtKI",
       "username": "sana_vibes",
-      "profile_pic": "/src/assets/profile2.jpeg"
+      "profile_pic": "/assets/profile2.jpeg"
     },
     {
       "id": "106",
       "username": "riya_rose",
-      "profile_pic": "/src/assets/profile1.jpeg"
+      "profile_pic": "/assets/profile1.jpeg"
     },
     {
       "id": "103",
       "username": "noor_diary",
-      "profile_pic": "/src/assets/profile3.jpg"
+      "profile_pic": "/assets/profile3.jpg"
     },
     {
       "id": "104",
       "username": "tara_smiles",
-      "profile_pic": "/src/assets/profile3.jpg"
+      "profile_pic": "/assets/profile3.jpg"
     },
     {
       "id": 1797087394835,
       "username": "riya_rose",
-      "profile_pic": "/src/assets/profile1.jpeg"
+      "profile_pic": "/assets/profile1.jpeg"
     },
     {
       "id": 1797087400141,
       "username": "sana_vibes",
-      "profile_pic": "src/assets/profile2.jpeg"
+      "profile_pic": "/assets/profile2.jpeg"
     }
   ]
 }
